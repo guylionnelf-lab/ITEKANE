@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guylionnelf-lab.github.io/ITEKANE/sitemap.xml
