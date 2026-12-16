@@ -1,4 +1,4 @@
-# INKORAMUTIMA
+# ITEKANE 
 
 Plateforme bilingue en français et en kirundi dédiée à la santé mentale, à l’écoute bienveillante et au bien-être.
 
